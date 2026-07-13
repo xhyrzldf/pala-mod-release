@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "installer": {
+    "latest": "1.0.0",
+    "name": "皮皮帕鲁模组安装器",
+    "download_cn": "https://sts2-mods-1323919747.cos.ap-shanghai.myqcloud.com/pala/releases/pala-mod-installer_v1.0.0.exe",
+    "download_intl": "",
+    "filename": "pala-mod-installer_v1.0.0.exe",
+    "sha256": "f097ad11c13ea3042015899620e3fe5afbe33a71005e24d48b207c6dff9f3522"
+  },
+  "mods": {
+    "BreedingHelper": {
+      "latest": "1.0.0",
+      "name": "配种助手",
+      "changelog": "v1.0 正式版：计算器反查/智能规划/帕鲁速查/词条图鉴/设置 五页签，只读",
+      "updated_at": "2026-07-14",
+      "download_cn": "https://gitee.com/forNoName/pala-mod-release/releases/download/BreedingHelper-v1.0.0/BreedingHelper_v1.0.0.zip",
+      "download_intl": "",
+      "filename": "BreedingHelper_v1.0.0.zip",
+      "sha256": "df1b32e5ce653da5523b69ca8211d310b6709ef363ae104ee110688332d976b8"
+    }
+  }
+}
